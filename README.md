@@ -21,10 +21,10 @@ Hi, I'm Ahmad. I study Computer Science at Universitas Negeri Jakarta and build 
 </a>
 
 <p align="center">
-  <a href="https://rujukcepat.vercel.app"><img src="assets/rujukcepat.svg" width="415" alt="RujukCepat: turns a voice report into a structured summary and suggests a suitable emergency room. Next.js, Supabase, Gemini API."></a>
-  <a href="https://portofolio-ahmad-mu.vercel.app/work/taskflow"><img src="assets/taskflow.svg" width="415" alt="TaskFlow: a team Kanban board where one chat message can create up to 20 tasks. React, PHP, MySQL, Gemini API."></a>
-  <img src="assets/baytmart.svg" width="415" alt="BaytMart: e-commerce back end from checkout to courier. Laravel, MySQL, Midtrans, Biteship.">
-  <a href="https://portofolio-ahmad-mu.vercel.app/work/fmipa-unj"><img src="assets/fmipa-unj.svg" width="415" alt="FMIPA UNJ: four websites for a university faculty and three study programs. WordPress, UI/UX, content migration, server upkeep."></a>
+  <a href="https://rujukcepat.vercel.app"><img src="assets/rujukcepat.svg" width="405" alt="RujukCepat: turns a voice report into a structured summary and suggests a suitable emergency room. Next.js, Supabase, Gemini API."></a>
+  <a href="https://portofolio-ahmad-mu.vercel.app/work/taskflow"><img src="assets/taskflow.svg" width="405" alt="TaskFlow: a team Kanban board where one chat message can create up to 20 tasks. React, PHP, MySQL, Gemini API."></a>
+  <img src="assets/baytmart.svg" width="405" alt="BaytMart: e-commerce back end from checkout to courier. Laravel, MySQL, Midtrans, Biteship.">
+  <a href="https://portofolio-ahmad-mu.vercel.app/work/fmipa-unj"><img src="assets/fmipa-unj.svg" width="405" alt="FMIPA UNJ: four websites for a university faculty and three study programs. WordPress, UI/UX, content migration, server upkeep."></a>
 </p>
 
 Source code: [RujukCepat](https://github.com/Ahmad-25-hub/rujukcepat) and [TaskFlow](https://github.com/Ahmad-25-hub/TaskFlow). RujukCepat uses simulated hospital capacity data.
