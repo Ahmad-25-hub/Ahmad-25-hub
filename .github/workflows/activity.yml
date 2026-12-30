@@ -1,0 +1,30 @@
+name: Update contribution skyline
+
+on:
+  schedule:
+    - cron: "23 17 * * *" # 00:23 WIB
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - name: Draw
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 -m venv /tmp/venv
+          /tmp/venv/bin/pip install --quiet fonttools==4.62.1
+          /tmp/venv/bin/python tools/activity.py
+      - name: Commit if the picture changed
+        run: |
+          git add assets/activity.svg assets/activity-mobile.svg
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update contribution skyline"
+          git push
